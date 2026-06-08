@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Background Layer (App Icon Shape) -->
+    <path
+        android:pathData="M100,48h312c28.7,0 52,23.3 52,52v312c0,28.7 -23.3,52 -52,52H100c-28.7,0 -52,-23.3 -52,-52V100c0,-28.7 23.3,-52 52,-52z"
+        android:fillColor="#FFE5E9" />
+
+    <!-- Newspaper Outer Border Fold / Shadow -->
+    <path
+        android:pathData="M392,120H120c-13.3,0 -24,10.7 -24,24v248c0,13.3 10.7,24 24,24h272c13.3,0 24,-10.7 24,-24V144c0,-13.3 -10.7,-24 -24,-24z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Newspaper Base Layer (Deep Crimson Red) -->
+    <path
+        android:pathData="M380,136H132c-6.6,0 -12,5.4 -12,12v236c0,6.6 5.4,12 12,12h248c6.6,0 12,-5.4 12,-12V148c0,-6.6 -5.4,-12 -12,-12z"
+        android:fillColor="#D32F2F" />
+
+    <!-- Vibrant Center Element (Glow Gradient / Core Emblem Background) -->
+    <path
+        android:pathData="M256,190c-36.5,0 -66,29.5 -66,66s29.5,66 66,66s66,-29.5 66,-66S292.5,190 256,190z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="256"
+                android:startY="190"
+                android:endX="256"
+                android:endY="322"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF5252" />
+                <item android:offset="1" android:color="#FF1744" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Vibrant Core Icon Element (The Stylized "N" / Flash of News) -->
+    <path
+        android:pathData="M236,216l32,0l28,48l0,-48l20,0l0,80l-32,0l-28,-48l0,48l-20,0z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Decorative Content Lines representing News/Text - Column 1 -->
+    <path
+        android:pathData="M148,168h80v12h-80z"
+        android:fillColor="#FFCDD2" />
+    <path
+        android:pathData="M148,192h60v8h-60z"
+        android:fillColor="#FFCDD2" />
+
+    <!-- Decorative Content Lines representing News/Text - Column 2 -->
+    <path
+        android:pathData="M284,168h80v12h-80z"
+        android:fillColor="#FFCDD2" />
+    <path
+        android:pathData="M304,192h60v8h-60z"
+        android:fillColor="#FFCDD2" />
+
+    <!-- Lower Newspaper Content Lines -->
+    <path
+        android:pathData="M148,340h216v8h-216z"
+        android:fillColor="#FFCDD2" />
+    <path
+        android:pathData="M148,360h160v8h-160z"
+        android:fillColor="#FFCDD2" />
+
+</vector>
